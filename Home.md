@@ -50,3 +50,6 @@ So far, we've created the GitHub repository, set up the basic folder structure, 
 We're currently in the early stages of development and are focusing on planning out the MVP. More functionality will be added as we move through the project.
 
 Our team also meets weekly to discuss progress, divide up tasks, and figure out what needs to be done next.
+
+Diagram:
+<img width="437" height="422" alt="image" src="https://github.com/user-attachments/assets/f2c35e9f-bb67-4275-8794-d3e521a80e32" />
