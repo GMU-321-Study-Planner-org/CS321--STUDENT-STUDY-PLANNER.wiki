@@ -56,6 +56,7 @@ Diagram:
 
 <img width="437" height="422" alt="image" src="https://github.com/user-attachments/assets/f2c35e9f-bb67-4275-8794-d3e521a80e32" />
 
+
 Issue: Core UI, Navigation, and Layout
 User Story: As a student, I want a clean dashboard and sidebar to switch between views.
 Storyboard / Sub-Issue:
@@ -64,6 +65,7 @@ With Feature: The user opens the web application and sees a clean main dashboard
 Technologies: React, JavaScript, HTML, CSS.
 
 <img width="212" height="171" alt="Screenshot 2026-11-04 191459" src="https://github.com/user-attachments/assets/32f92cbb-18de-49fd-8f8f-9b78b8033cc4" />
+
 
 
 Issue: Interactive Academic Calendar
