@@ -55,3 +55,23 @@ Diagram:
 
 
 <img width="437" height="422" alt="image" src="https://github.com/user-attachments/assets/f2c35e9f-bb67-4275-8794-d3e521a80e32" />
+
+Issue: Core UI, Navigation, and Layout
+User Story: As a student, I want a clean dashboard and sidebar to switch between views.
+Storyboard / Sub-Issue:
+Without Feature: The user has to open multiple browser tabs or disparate documents (syllabus PDFs, notes) to access calendar views, course details, and task lists, leading to a cluttered workspace and poor organization.
+With Feature: The user opens the web application and sees a clean main dashboard. Using the persistent sidebar navigation, the user seamlessly switches between the Calendar, Course Manager, Task List, and Settings views with single clicks.
+Technologies: React, JavaScript, HTML, CSS.
+
+<img width="212" height="171" alt="Screenshot 2026-11-04 191459" src="https://github.com/user-attachments/assets/32f92cbb-18de-49fd-8f8f-9b78b8033cc4" />
+
+
+Issue: Interactive Academic Calendar
+User Story: As a student, I want to view monthly and weekly schedules with color-coded courses and deadline alerts.
+Storyboard / Sub-Issue:
+Without Feature: The user uses a static paper planner or basic non-academic digital calendar where assignments look identical, deadlines are easily overlooked, and detailed session info cannot be expanded.
+With Feature: The user opens the calendar view in FullCalendar. Course events and study blocks appear color-coded by subject with visual warnings for approaching/overdue deadlines. Clicking any event opens a detailed modal displaying task type, priority, and completion status.
+Technologies: FullCalendar, React, JavaScript.
+
+<img width="113" height="150" alt="Screenshot 2026-11-04 191515" src="https://github.com/user-attachments/assets/c48c4a5b-7c43-469c-b3f2-aad13857645a" />
+
