@@ -77,3 +77,96 @@ Technologies: FullCalendar, React, JavaScript.
 
 <img width="113" height="150" alt="Screenshot 2026-11-04 191515" src="https://github.com/user-attachments/assets/c48c4a5b-7c43-469c-b3f2-aad13857645a" />
 
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+Project Deliverable 04 — Business Logic Mini-Sprint
+
+Change Log
+
+During the November 2026 sprint, we expanded our initial Student Study Planner MVP by adding backend functionality and database storage.
+
+One important change was how we handled Canvas integration. We originally considered using the Canvas API or web scraping, but we ended up using Canvas calendar feeds (.ics) instead. This allowed us to import assignments and calendar events without requiring API access.
+
+We also identified a problem with clearing imported calendar data. Previously, users had to manually delete the local database file to start over.
+
+On November 12, we added a Clear Canvas feature that lets users remove imported Canvas assignments and events directly from the application while keeping manually created tasks and study sessions.
+
+Technology Used
+
+Our calendar MVP uses the following technologies:
+
+JavaScript: Used for frontend functionality and backend application logic.
+
+HTML and CSS: Used to build and style the student dashboard.
+
+Node.js: Runs the JavaScript backend.
+
+Express.js: Handles client-server communication through HTTP API endpoints.
+
+SQLite: Stores courses, assignments, calendar events, and study sessions.
+
+better-sqlite3: Provides SQLite database access from Node.js.
+
+ical.js: Parses imported Canvas calendar feeds.
+
+Git and GitHub: Used for version control, feature branches, pull requests, and documentation.
+
+The application follows a layered client-server architecture. The frontend handles user interactions, the backend manages requests and application logic, and SQLite provides persistent storage.
+
+Contributions and Design Decisions
+
+Clear Canvas Calendar Feature — Masih Qureshi (MQ-cmd)
+
+I worked on the Clear Canvas Calendar feature to improve how users manage imported calendar information.
+
+The feature was implemented across three files:
+
+frontend/index.html — Added the Clear Canvas button.
+
+frontend/app.js — Added the confirmation dialog, DELETE request, and dashboard refresh.
+
+backend/server.js — Added the endpoint that removes imported data using a SQLite transaction.
+
+The main design decision was to distinguish Canvas-imported assignments from manually created assignments using the existing source field.
+
+This allows users to clear imported Canvas information without losing tasks they entered themselves.
+
+I tested the feature locally by importing the sample Canvas calendar, adding a manual assignment, and clearing the imported data. The imported assignments and events were removed, while the manual assignment remained.
+
+Design documents:
+
+Conceptual Class Diagram
+
+Detailed UML / Module Diagram
+
+Canvas Import Sequence Diagram
+
+Clear Canvas Calendar Sequence Diagram
+
+Diagrams: [Design diagram files](https://github.com/GMU-321-Study-Planner-org/CS321--STUDENT-STUDY-PLANNER/tree/feature/clear-canvas-calendar/docs/design-diagrams)
+
+Implementation: [Pull Request #14](https://github.com/GMU-321-Study-Planner-org/CS321--STUDENT-STUDY-PLANNER/pull/14)
+
+Diagram review: Pending teammate verification and approval.
+
+Other Team Contributions
+
+The team will document the remaining members' implemented features, design diagrams, source code links, and contribution percentages for jointly developed components.
+
+Software Reuse
+
+The calendar implementation reuses several established open-source libraries.
+
+Express.js provides HTTP routing and middleware, reducing the need to build a web server from scratch.
+
+better-sqlite3 provides database access and transaction support, simplifying persistent storage.
+
+ical.js handles iCalendar parsing, including calendar events and recurring event information.
+
+For the Clear Canvas feature, we reused the application's existing API helper, database connection, SQLite schema, and frontend rendering functions.
+
+Reusing these components helped keep the new functionality consistent with the existing implementation and reduced duplicated code.
+
