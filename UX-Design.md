@@ -1,3 +1,5 @@
+
+<img width="952" height="932" alt="1" src="https://github.com/user-attachments/assets/1ae94760-0a90-4e6e-81fe-3377ab8f07f2" />
 # UX Design — Student Study Planner (Plan of Study)
 
 **CS 321 Deliverable: User Experience (UX) Design**  
