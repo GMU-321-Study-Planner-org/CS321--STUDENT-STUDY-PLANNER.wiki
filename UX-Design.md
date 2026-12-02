@@ -58,6 +58,7 @@ These are the project's existing editable diagrams, referenced here rather than 
 **Explanation:** The module view separates the browser UI, Express API, Canvas calendar processing, assignment prioritization, and SQLite database. The interface sends user commands and renders results; backend logic validates actions, processes the calendar feed, ranks assignments, and persists changes. This separation supports consistent experiences across Dashboard, Assignments, and Calendar. **Design-snapshot note:** The diagram shows earlier module paths; current code also appears under `backend/public/` and `backend/server/`. Diagram labels should be reconciled with the current implementation before presenting them as exact source locations.
 
 ### Diagram 3 — Canvas Import Sequence Diagram:
+<img width="1090" height="739" alt="Screenshot 2026-12-02 141331" src="https://github.com/user-attachments/assets/ba39f178-1bf2-437e-9f4d-7a5492f41e6e" />
 
 
 
