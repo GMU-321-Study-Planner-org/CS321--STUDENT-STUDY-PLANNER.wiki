@@ -114,8 +114,7 @@ A useful evaluation would observe several students attempting these tasks, note 
 - [Canvas synchronization design](https://github.com/GMU-321-Study-Planner-org/CS321--STUDENT-STUDY-PLANNER/blob/main/docs/canvas-sync.md)
 - [Assignment management notes](https://github.com/GMU-321-Study-Planner-org/CS321--STUDENT-STUDY-PLANNER/blob/main/ISSUE-8-CONTRIBUTION.md)
 - [All existing design diagrams](https://github.com/GMU-321-Study-Planner-org/CS321-
-<img width="1924" height="1874" alt="diagrams drawio" src="https://github.com/user-attachments/assets/82ee5dea-73ba-4783-85b6-a4ba55595e47" />
-<img width="1924" height="1874" alt="diagrams drawio" src="https://github.com/user-attachments/assets/2e308c67-206b-4a8a-9a01-236c94c645fe" />
+
 -STUDENT-STUDY-PLANNER/tree/main/docs/design-diagrams)
 
 ---
