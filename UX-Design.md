@@ -124,6 +124,4 @@ A useful evaluation would observe several students attempting these tasks, note 
 
 
 
-<img width="597" height="592" alt="Screenshot 2026-12-02 141240" src="https://github.com/user-attachments/assets/8fcccf10-38d5-43e3-a932-ea44c5b39410" />
-<img width="1246" height="1108" alt="Screenshot 2026-12-02 141321" src="https://github.com/user-attachments/assets/bd05da41-113b-427b-801f-b48f3dbd6d70" />
-<img width="1090" height="739" alt="Screenshot 2026-12-02 141331" src="https://github.com/user-attachments/assets/ba39f178-1bf2-437e-9f4d-7a5492f41e6e" />
+
