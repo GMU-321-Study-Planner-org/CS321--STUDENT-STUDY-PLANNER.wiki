@@ -43,7 +43,7 @@ The student creates a study session and sees it in Calendar. Goals & Focus then 
 These are the project's existing editable diagrams, referenced here rather than recreated inconsistently. Each diagram illustrates a different layer of the UX and supporting design.
 
 ### Diagram 1 — Conceptual Class Diagram
-
+<img width="597" height="592" alt="Screenshot 2026-12-02 141240" src="https://github.com/user-attachments/assets/8fcccf10-38d5-43e3-a932-ea44c5b39410" />
 
 
 [Editable diagram](https://github.com/GMU-321-Study-Planner-org/CS321--STUDENT-STUDY-PLANNER/blob/main/docs/design-diagrams/01-conceptual-class-diagram.drawio)
@@ -51,12 +51,13 @@ These are the project's existing editable diagrams, referenced here rather than 
 **Explanation:** This diagram models the main academic entities: Canvas Feed, Assignment, Calendar Event, Course, and Study Session, and their associations/multiplicities. Assignment includes title, due date, completion state, and source (Canvas or manual); Course includes course code, name, and priority; Study Session includes start time, duration, and topic. The diagram clarifies the difference between academic deadlines, general calendar events, and study time that the user schedules. It is a conceptual model, not a literal list of JavaScript classes.
 
 ### Diagram 2 — Detailed Module / UML Design
+<img width="1246" height="1108" alt="Screenshot 2026-12-02 141321" src="https://github.com/user-attachments/assets/bd05da41-113b-427b-801f-b48f3dbd6d70" />
 
 
 
 **Explanation:** The module view separates the browser UI, Express API, Canvas calendar processing, assignment prioritization, and SQLite database. The interface sends user commands and renders results; backend logic validates actions, processes the calendar feed, ranks assignments, and persists changes. This separation supports consistent experiences across Dashboard, Assignments, and Calendar. **Design-snapshot note:** The diagram shows earlier module paths; current code also appears under `backend/public/` and `backend/server/`. Diagram labels should be reconciled with the current implementation before presenting them as exact source locations.
 
-### Diagram 3 — Canvas Import Sequence Diagram
+### Diagram 3 — Canvas Import Sequence Diagram:
 
 
 
@@ -125,6 +126,5 @@ A useful evaluation would observe several students attempting these tasks, note 
 
 
 
-<img width="597" height="592" alt="Screenshot 2026-12-02 141240" src="https://github.com/user-attachments/assets/8fcccf10-38d5-43e3-a932-ea44c5b39410" />
-<img width="1246" height="1108" alt="Screenshot 2026-12-02 141321" src="https://github.com/user-attachments/assets/bd05da41-113b-427b-801f-b48f3dbd6d70" />
-<img width="1090" height="739" alt="Screenshot 2026-12-02 141331" src="https://github.com/user-attachments/assets/ba39f178-1bf2-437e-9f4d-7a5492f41e6e" />
+
+
