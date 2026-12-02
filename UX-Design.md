@@ -115,7 +115,7 @@ A useful evaluation would observe several students attempting these tasks, note 
 - [Current dashboard markup](https://github.com/GMU-321-Study-Planner-org/CS321--STUDENT-STUDY-PLANNER/blob/main/backend/public/index.html)
 - [Canvas synchronization design](https://github.com/GMU-321-Study-Planner-org/CS321--STUDENT-STUDY-PLANNER/blob/main/docs/canvas-sync.md)
 - [Assignment management notes](https://github.com/GMU-321-Study-Planner-org/CS321--STUDENT-STUDY-PLANNER/blob/main/ISSUE-8-CONTRIBUTION.md)
-- [All existing design diagrams](https://github.com/GMU-321-Study-Planner-org/CS321-
+- [All existing design diagrams](https://github.com/GMU-321-Study-Planner-org/CS321--STUDENT-STUDY-PLANNER/tree/main/docs/design-diagrams)
 
 -STUDENT-STUDY-PLANNER/tree/main/docs/design-diagrams)
 
