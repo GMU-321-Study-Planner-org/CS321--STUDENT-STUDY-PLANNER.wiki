@@ -1,4 +1,6 @@
 
+<img width="1924" height="1874" alt="1-Page-2 drawio" src="https://github.com/user-attachments/assets/afcf6814-bfee-4691-b879-4fc6701e0500" />
+
 <img width="952" height="932" alt="1" src="https://github.com/user-attachments/assets/1ae94760-0a90-4e6e-81fe-3377ab8f07f2" />
 # UX Design — Student Study Planner (Plan of Study)
 
