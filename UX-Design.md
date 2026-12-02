@@ -1,7 +1,4 @@
 
-<img width="1924" height="1874" alt="1-Page-2 drawio" src="https://github.com/user-attachments/assets/afcf6814-bfee-4691-b879-4fc6701e0500" />
-
-<img width="952" height="932" alt="1" src="https://github.com/user-attachments/assets/1ae94760-0a90-4e6e-81fe-3377ab8f07f2" />
 # UX Design — Student Study Planner (Plan of Study)
 
 **CS 321 Deliverable: User Experience (UX) Design**  
@@ -124,3 +121,9 @@ A useful evaluation would observe several students attempting these tasks, note 
 ---
 
 *UX design deliverable prepared from the repository's existing interface and diagrams. Proposed requirements and test procedures are distinguished from verified implementation and testing.*
+
+
+
+<img width="597" height="592" alt="Screenshot 2026-12-02 141240" src="https://github.com/user-attachments/assets/8fcccf10-38d5-43e3-a932-ea44c5b39410" />
+<img width="1246" height="1108" alt="Screenshot 2026-12-02 141321" src="https://github.com/user-attachments/assets/bd05da41-113b-427b-801f-b48f3dbd6d70" />
+<img width="1090" height="739" alt="Screenshot 2026-12-02 141331" src="https://github.com/user-attachments/assets/ba39f178-1bf2-437e-9f4d-7a5492f41e6e" />
